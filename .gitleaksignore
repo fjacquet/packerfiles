@@ -1,0 +1,5 @@
+# Public Windows setup keys published by Microsoft.
+archive/answer_files/10/Autounattend.xml:generic-api-key:49
+archive/answer_files/81/Autounattend.xml:generic-api-key:49
+floppy/eval-win10x64-enterprise/Autounattend.xml:generic-api-key:43
+floppy/eval-win10x86-enterprise/Autounattend.xml:generic-api-key:40
